@@ -1,0 +1,19 @@
+g++ -std=c++17 -Wall -O2 -o scalping_bot.exe \
+  main.cpp ScalpingBot.cpp BybitBot.cpp TradingGUI.cpp LogDisplay.cpp TradesTable.cpp StatsPanel.cpp PriceChart.cpp SettingsDialog.cpp Config.cpp \
+  moc_LogDisplay.cpp moc_PriceChart.cpp moc_SettingsDialog.cpp moc_StatsPanel.cpp moc_TradingGUI.cpp moc_TradesTable.cpp \
+  -I. \
+  -I/mingw64/include \
+  -I/mingw64/include/qt6 \
+  -I/mingw64/include/qt6/QtWidgets \
+  -I/mingw64/include/qt6/QtCharts \
+  -I/mingw64/include/qt6/QtCore \
+  -I/mingw64/include/qt6/QtGui \
+  -I"C:/msys64/home/Mindaugas/vcpkg/websocketpp/install/include" \
+  -I"C:/msys64/home/Mindaugas/vcpkg/installed/x64-windows-static/include" \
+  -L/mingw64/lib \
+  -lQt6Widgets -lQt6Charts -lQt6Core -lQt6Gui \
+  -lcurl -lssl -lcrypto -lpthread -lws2_32
+
+
+
+g++ -std=c++17 -Wall -O2 -o scalping_bot.exe   main.cpp ScalpingBot.cpp BybitBot.cpp TradingGUI.cpp LogDisplay.cpp TradesTable.cpp StatsPanel.cpp PriceChart.cpp SettingsDialog.cpp Config.cpp   moc_LogDisplay.cpp moc_PriceChart.cpp moc_SettingsDialog.cpp moc_StatsPanel.cpp moc_TradingGUI.cpp moc_TradesTable.cpp   -I.   -I/mingw64/include   -I/mingw64/include/qt6   -I/mingw64/include/qt6/QtWidgets   -I/mingw64/include/qt6/QtCharts   -I/mingw64/include/qt6/QtCore   -I/mingw64/include/qt6/QtGui   -I"C:/msys64/home/Mindaugas/vcpkg/websocketpp/install/include"   -I"C:/msys64/home/Mindaugas/vcpkg/installed/x64-windows-static/include"   -L/mingw64/lib   -lQt6Widgets -lQt6Charts -lQt6Core -lQt6Gui   -lcurl -lssl -lcrypto -lpthread -lws2_32
